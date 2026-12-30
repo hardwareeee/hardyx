@@ -1,7 +1,0 @@
-**
-!package.json
-!package-lock.json
-!tsconfig.json
-!environment.d.ts
-!src/
-!src/**/*.ts
