@@ -1,0 +1,45 @@
+{
+  "name": "hardyx",
+  "version": "1.0.1",
+  "description": "HARDYX Discord bot",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "start": "node dist/src/index.js",
+    "dev": "concurrently \"tsc -w\" \"nodemon ./dist/src/index.js\"",
+    "hard": "rm -rf ./dist && npm run build && npm run dev",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "HARDYX",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@typegoose/typegoose": "^13.6.0",
+    "axios": "^1.23.0",
+    "chalk": "^4.1.2",
+    "discord.js": "^14.29.0",
+    "dotenv": "^10.0.0",
+    "mongoose": "^9.14.2",
+    "tslib": "^2.9.1"
+  },
+  "devDependencies": {
+    "@tsconfig/node16": "^1.0.2",
+    "@types/jest": "^29.2.4",
+    "@types/node": "^22.20.8",
+    "@types/node-cron": "^3.0.6",
+    "concurrently": "^7.6.0",
+    "jest": "^29.3.1",
+    "nodemon": "^3.1.15",
+    "ts-jest": "^29.4.16",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "overrides": {
+    "@typegoose/typegoose": {
+      "mongoose": "$mongoose"
+    }
+  }
+}
