@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="40" viewBox="0 0 168 40">
+<title>Star on GitHub</title>
+<rect width="168" height="40" rx="10" fill="#222743"/>
+<g transform="translate(23 20)" fill="none" stroke="white" stroke-width="1.6" stroke-linejoin="round"><path fill="#ffe38b" stroke="#ffe38b" d="M0-10 3-3 10-3 5 2 6 9 0 5-6 9-5 2-10-3-3-3Z"/></g>
+<text x="43" y="25" fill="white" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">Star on GitHub</text>
+</svg>

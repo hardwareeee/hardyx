@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="40" viewBox="0 0 132 40">
+<title>Feedback</title>
+<rect width="132" height="40" rx="10" fill="#116760"/>
+<g transform="translate(23 20)" fill="none" stroke="white" stroke-width="1.6" stroke-linejoin="round"><path d="M-9-7H9V5H-2L-7 9V5H-9Z M-5-1H5"/></g>
+<text x="43" y="25" fill="white" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">Feedback</text>
+</svg>
